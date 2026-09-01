@@ -40,7 +40,7 @@ def home():
         url = request.form['url']
         result, reasons = check_phishing(url)
     return render_template('index.html', result=result, url=url, reasons=reasons)
-import os
+
 
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 5000))
